@@ -20,7 +20,7 @@
 </head>
 <body><div class="wrap">
 <h1>OlympusForge Privacy Policy</h1>
-<p class="meta">Last updated: December 14, 2026 · OlympusForge for Android (package com.lumenarc.forgefit), published by LumenArc LLC</p>
+<p class="meta">Last updated: December 15, 2026 · OlympusForge for Android (package com.lumenarc.forgefit), published by LumenArc LLC</p>
 
 <p>OlympusForge is local-first. Your workouts are stored on your phone and stay there unless you sign in and turn on cloud backup. We do not sell your data and we do not share your training history.</p>
 
@@ -36,6 +36,7 @@
 <tr><td>Run Together rooms</td><td>If you start or join a Run Together session, a short-lived room is stored with your account ID, your display name (or the part of your email before the @), the room code, the program and the start time in Firestore so both phones start together.</td><td>Yes. Only if you use Run Together.</td></tr>
 <tr><td>Advertising ID</td><td>Google AdMob uses it to show and measure ads in the free version.</td><td>Yes. Gold removes ads. You can reset or delete the ID in Android settings.</td></tr>
 <tr><td>Purchase status</td><td>Tells the app whether your Gold subscription is active.</td><td>Only if you subscribe. Google Play handles payment; we never see card details.</td></tr>
+<tr><td>Gold redeem codes and comp passes</td><td>If you redeem a Gold code, we store your account ID with that code (the code's "redeemed by" field) and the time it was redeemed, so the code can only be used once. We also store your Gold pass end date and the code you used on your account, so the pass follows your account to a new phone.</td><td>Yes. Only if you redeem a code. You must be signed in to redeem.</td></tr>
 </table>
 
 <h2>3. Camera and videos (on-device only)</h2>
@@ -58,14 +59,14 @@
 <table>
 <tr><th>Provider</th><th>Purpose</th><th>Data it receives</th></tr>
 <tr><td>Google Firebase Authentication</td><td>Sign-in</td><td>Email address, account ID</td></tr>
-<tr><td>Google Firebase Firestore</td><td>Cloud backup (Gold), Run Together rooms</td><td>Workout sessions and sets; Run Together room details</td></tr>
+<tr><td>Google Firebase Firestore</td><td>Cloud backup (Gold), Run Together rooms, Gold codes and passes</td><td>Workout sessions and sets; Run Together room details; account ID and pass end date for redeemed Gold codes</td></tr>
 <tr><td>Google AdMob</td><td>Ads in the free version</td><td>Advertising ID, basic device and app information</td></tr>
 <tr><td>Google Play Billing</td><td>Subscriptions</td><td>Purchase token and subscription status</td></tr>
 <tr><td>Google ML Kit</td><td>Pose detection for Form Check and Film Review</td><td>Runs on your phone; no video is sent to us</td></tr>
 </table>
 
 <h2>7. How long we keep data</h2>
-<p>On your phone: until you delete it, clear the app's data, or uninstall. In the cloud: while your account exists. Run Together rooms are deleted by the host or when the host deletes their account; deleting your account also removes your name from rooms you joined. All network traffic uses TLS encryption.</p>
+<p>On your phone: until you delete it, clear the app's data, or uninstall. In the cloud: while your account exists. Run Together rooms are deleted by the host or when the host deletes their account; deleting your account also removes your name from rooms you joined. If you redeemed a Gold code and then delete your account, your account and its pass details are deleted, but the code record keeps the account ID that redeemed it. That ID no longer belongs to an active account. All network traffic uses TLS encryption.</p>
 
 <h2>8. Deleting your account and data</h2>
 <ul>
@@ -73,6 +74,7 @@
 <li><strong>On the web:</strong> follow the steps at <a href="https://heatguyd.github.io/olympusforge/delete-account.html">heatguyd.github.io/olympusforge/delete-account.html</a>, or email <a href="mailto:lumennyxdev@gmail.com?subject=Delete%20my%20OlympusForge%20account">lumennyxdev@gmail.com</a> from your account's email address. We complete email requests within 30 days.</li>
 <li><strong>Data on your phone:</strong> uninstall the app, or go to Android Settings → Apps → OlympusForge → Storage → Clear data.</li>
 </ul>
+<p>If you redeemed a Gold code, deleting your account deletes your pass, but the record of that code keeps the account ID that redeemed it.</p>
 <p>Deleting your account does not cancel a Gold subscription. Cancel it in Google Play under Payments &amp; subscriptions.</p>
 
 <h2>9. Your choices</h2>
